@@ -1,0 +1,14 @@
+C:\Users\Lisandro\source\repos\Programacion1Asincrona9-G1-2026\RegistroUsurios\obj\Debug\RegistroUsurios.csproj.AssemblyReference.cache
+C:\Users\Lisandro\source\repos\Programacion1Asincrona9-G1-2026\RegistroUsurios\obj\Debug\RegistroUsurios.csproj.CoreCompileInputs.cache
+C:\Users\Lisandro\source\repos\Programacion1Asincrona9-G1-2026\RegistroUsurios\bin\Debug\RegistroUsurios.exe.config
+C:\Users\Lisandro\source\repos\Programacion1Asincrona9-G1-2026\RegistroUsurios\bin\Debug\RegistroUsurios.exe
+C:\Users\Lisandro\source\repos\Programacion1Asincrona9-G1-2026\RegistroUsurios\bin\Debug\RegistroUsurios.pdb
+C:\Users\Lisandro\source\repos\Programacion1Asincrona9-G1-2026\RegistroUsurios\obj\Debug\RegistroUsurios.exe
+C:\Users\Lisandro\source\repos\Programacion1Asincrona9-G1-2026\RegistroUsurios\obj\Debug\RegistroUsurios.pdb
+C:\Users\Lisandro\source\repos\Desarrollo-de-un-sistema-CRUD\RegistroUsurios\bin\Debug\RegistroUsurios.exe.config
+C:\Users\Lisandro\source\repos\Desarrollo-de-un-sistema-CRUD\RegistroUsurios\bin\Debug\RegistroUsurios.exe
+C:\Users\Lisandro\source\repos\Desarrollo-de-un-sistema-CRUD\RegistroUsurios\bin\Debug\RegistroUsurios.pdb
+C:\Users\Lisandro\source\repos\Desarrollo-de-un-sistema-CRUD\RegistroUsurios\obj\Debug\RegistroUsurios.csproj.AssemblyReference.cache
+C:\Users\Lisandro\source\repos\Desarrollo-de-un-sistema-CRUD\RegistroUsurios\obj\Debug\RegistroUsurios.csproj.CoreCompileInputs.cache
+C:\Users\Lisandro\source\repos\Desarrollo-de-un-sistema-CRUD\RegistroUsurios\obj\Debug\RegistroUsurios.exe
+C:\Users\Lisandro\source\repos\Desarrollo-de-un-sistema-CRUD\RegistroUsurios\obj\Debug\RegistroUsurios.pdb
